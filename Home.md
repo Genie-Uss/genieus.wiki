@@ -7,7 +7,7 @@
 | 🎯 트러블슈팅 | 실제로 겪은 문제와 해결 과정 |
 
 
-## 👥 팀별 역할별 문서 보기
+## 👥 팀원별 문서 보기
 
 - [정우준](https://github.com/Genie-Uss/genieus/wiki/정우준)
 - [최성민](https://github.com/Genie-Uss/genieus/wiki/최성민)
