@@ -1,5 +1,3 @@
-# 🧭 Wiki Navigation
-
 ## 📚 문서 목차
 - [Home](Home)
 - [주요 기능](주요-기능)
