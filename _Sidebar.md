@@ -1,5 +1,11 @@
 ## 📚 문서 목차
 ### [🏠 Home](Home)
+### 👥 팀원별 문서 보기
+- [정우준](https://github.com/Genie-Uss/genieus/wiki/정우준)
+- [최성민](https://github.com/Genie-Uss/genieus/wiki/최성민)
+- [김수빈](https://github.com/Genie-Uss/genieus/wiki/김수빈)
+- [류지윤](https://github.com/Genie-Uss/genieus/wiki/류지윤)
+- [박상욱](https://github.com/Genie-Uss/genieus/wiki/박상욱)
 ### [⛳️ 주요 기능](주요-기능)
 - [🌐 게이트웨이&인증](게이트웨이&인증)
 - [🪄 주문](주문)
