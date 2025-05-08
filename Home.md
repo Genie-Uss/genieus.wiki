@@ -14,9 +14,3 @@
 - [김수빈](https://github.com/Genie-Uss/genieus/wiki/김수빈)
 - [류지윤](https://github.com/Genie-Uss/genieus/wiki/류지윤)
 - [박상욱](https://github.com/Genie-Uss/genieus/wiki/박상욱)
-
-
-## 📌 참고
-
-- 자세한 시스템 아키텍처나 기술 스택은 [README](https://github.com/Genie-Uss/genieus)에서 확인하실 수 있습니다.
-
